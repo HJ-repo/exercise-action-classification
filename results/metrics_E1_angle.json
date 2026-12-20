@@ -1,0 +1,82 @@
+{
+  "tag": "E1_angle",
+  "model": "mlp",
+  "dataset": "angle_none",
+  "input_shape": [
+    30,
+    23
+  ],
+  "epochs": 30,
+  "standardize": false,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "per_seed": [
+    {
+      "seed": 0,
+      "train_acc": 0.9407514333724976,
+      "val_acc": 0.7183098793029785,
+      "test_acc": 0.6403940886699507,
+      "test_macro_f1": 0.6451676055575896
+    },
+    {
+      "seed": 1,
+      "train_acc": 0.9985548853874207,
+      "val_acc": 0.6760563254356384,
+      "test_acc": 0.6354679802955665,
+      "test_macro_f1": 0.6492124857117176
+    },
+    {
+      "seed": 2,
+      "train_acc": 1.0,
+      "val_acc": 0.7323943376541138,
+      "test_acc": 0.7142857142857143,
+      "test_macro_f1": 0.7341184166088981
+    }
+  ],
+  "saved_seed": 2,
+  "class_names": [
+    "jumping_jack",
+    "lunge",
+    "side_step",
+    "squat",
+    "step_up"
+  ],
+  "confusion_matrix": [
+    [
+      24,
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      25,
+      0,
+      10,
+      9
+    ],
+    [
+      0,
+      0,
+      16,
+      0,
+      13
+    ],
+    [
+      0,
+      0,
+      0,
+      47,
+      1
+    ],
+    [
+      0,
+      21,
+      2,
+      0,
+      33
+    ]
+  ],
+  "most_confused": "step_up -> lunge (21)"
+}

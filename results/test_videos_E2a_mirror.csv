@@ -1,0 +1,11 @@
+video,true,pred,confidence,wrong_windows,wrong_window_start_frames
+jumping_jack/636IhyuvN-4,jumping_jack,jumping_jack,0.672,0/15,
+jumping_jack/my_jumpingjack,jumping_jack,jumping_jack,0.428,2/11,135 150
+lunge/i3TNJmnInI0,lunge,lunge,0.457,8/27,0 15 105 120 210 225 300 315
+lunge/my_lunge,lunge,lunge,0.367,7/17,0 90 105 120 135 210 225
+side_step/df0036zWrDw,side_step,side_step,0.741,0/16,
+side_step/my_sidestep,side_step,step_up,0.428,11/13,0 15 30 60 75 90 105 120 135 165 180
+squat/my_squart,squat,squat,0.524,1/20,0
+squat/noW1ykycDf4,squat,squat,0.652,1/28,45
+step_up/S9uzCELLo_0,step_up,lunge,0.347,27/45,30 45 60 75 90 105 120 135 150 165 180 270 285 300 315 330 345 420 435 450 465 480 495 585 600 615 630
+step_up/my_stepup,step_up,step_up,0.553,1/11,150

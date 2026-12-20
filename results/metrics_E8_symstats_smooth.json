@@ -1,0 +1,82 @@
+{
+  "tag": "E8_symstats_smooth",
+  "model": "mlp",
+  "dataset": "sym_smooth_stats60",
+  "input_shape": [
+    1,
+    92
+  ],
+  "epochs": 30,
+  "standardize": true,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "per_seed": [
+    {
+      "seed": 0,
+      "train_acc": 1.0,
+      "val_acc": 0.9672130942344666,
+      "test_acc": 0.8306010928961749,
+      "test_macro_f1": 0.8187783285896494
+    },
+    {
+      "seed": 1,
+      "train_acc": 1.0,
+      "val_acc": 0.9672130942344666,
+      "test_acc": 0.8907103825136612,
+      "test_macro_f1": 0.8621217676296148
+    },
+    {
+      "seed": 2,
+      "train_acc": 1.0,
+      "val_acc": 0.9672130942344666,
+      "test_acc": 0.912568306010929,
+      "test_macro_f1": 0.9127922111215507
+    }
+  ],
+  "saved_seed": 0,
+  "class_names": [
+    "jumping_jack",
+    "lunge",
+    "side_step",
+    "squat",
+    "step_up"
+  ],
+  "confusion_matrix": [
+    [
+      22,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      38,
+      0,
+      2,
+      0
+    ],
+    [
+      9,
+      0,
+      14,
+      0,
+      2
+    ],
+    [
+      0,
+      1,
+      0,
+      42,
+      1
+    ],
+    [
+      0,
+      16,
+      0,
+      0,
+      36
+    ]
+  ],
+  "most_confused": "step_up -> lunge (16)"
+}

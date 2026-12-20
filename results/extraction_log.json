@@ -1,0 +1,127 @@
+{
+  "train/side_step/kptNOiOTBgA": {
+    "source": "https://www.youtube.com/shorts/kptNOiOTBgA"
+  },
+  "train/side_step/GYmECwBE0U0": {
+    "source": "https://www.youtube.com/shorts/GYmECwBE0U0"
+  },
+  "train/side_step/zft6n0p0G3M": {
+    "source": "https://www.youtube.com/shorts/zft6n0p0G3M"
+  },
+  "train/side_step/E51yeXQYj74": {
+    "source": "https://www.youtube.com/shorts/E51yeXQYj74"
+  },
+  "train/side_step/lQtnQPQYmv4": {
+    "source": "https://www.youtube.com/shorts/lQtnQPQYmv4"
+  },
+  "test/side_step/df0036zWrDw": {
+    "source": "https://www.youtube.com/shorts/df0036zWrDw"
+  },
+  "train/step_up/AiP9Cv0gkl8": {
+    "source": "https://youtube.com/shorts/AiP9Cv0gkl8"
+  },
+  "train/step_up/R8W8DA4jqvI": {
+    "source": "https://youtube.com/shorts/R8W8DA4jqvI"
+  },
+  "train/step_up/1i39dKKPzsU": {
+    "source": "https://www.youtube.com/shorts/1i39dKKPzsU"
+  },
+  "train/step_up/wOoGczWEUoE": {
+    "source": "https://www.youtube.com/shorts/wOoGczWEUoE"
+  },
+  "train/step_up/85__swd8loc": {
+    "source": "https://www.youtube.com/shorts/85__swd8loc"
+  },
+  "test/step_up/S9uzCELLo_0": {
+    "source": "https://youtube.com/shorts/S9uzCELLo_0"
+  },
+  "train/lunge/b_2qgdXT_QQ": {
+    "source": "https://youtube.com/shorts/b_2qgdXT_QQ"
+  },
+  "train/lunge/wkPpcAqvats": {
+    "source": "https://youtube.com/shorts/wkPpcAqvats"
+  },
+  "train/lunge/ezAWSmFSsxM": {
+    "source": "https://www.youtube.com/shorts/ezAWSmFSsxM"
+  },
+  "train/lunge/tY4WpFQ_SmM": {
+    "source": "https://www.youtube.com/shorts/tY4WpFQ_SmM"
+  },
+  "train/lunge/znEIXTGPCV0": {
+    "source": "https://www.youtube.com/shorts/znEIXTGPCV0"
+  },
+  "test/lunge/i3TNJmnInI0": {
+    "source": "https://www.youtube.com/shorts/i3TNJmnInI0"
+  },
+  "train/squat/4Ntle88WdKU": {
+    "source": "https://www.youtube.com/shorts/4Ntle88WdKU"
+  },
+  "train/squat/3fl7uYmiMVw": {
+    "source": "https://www.youtube.com/shorts/3fl7uYmiMVw"
+  },
+  "train/squat/2j3oXXC577E": {
+    "source": "https://www.youtube.com/shorts/2j3oXXC577E"
+  },
+  "train/squat/Z09h_OcV0YU": {
+    "source": "https://www.youtube.com/shorts/Z09h_OcV0YU"
+  },
+  "train/squat/5Wd4S29E-yE": {
+    "source": "https://www.youtube.com/shorts/5Wd4S29E-yE"
+  },
+  "test/squat/noW1ykycDf4": {
+    "source": "https://www.youtube.com/shorts/noW1ykycDf4"
+  },
+  "train/jumping_jack/yg3KQQn3QWg": {
+    "source": "https://youtube.com/shorts/yg3KQQn3QWg"
+  },
+  "train/jumping_jack/bT2iY8IjEU0": {
+    "source": "https://youtube.com/shorts/bT2iY8IjEU0"
+  },
+  "train/jumping_jack/S8V_iXijSwc": {
+    "source": "https://www.youtube.com/shorts/S8V_iXijSwc"
+  },
+  "train/jumping_jack/B2Bi9Xr6d2A": {
+    "source": "https://www.youtube.com/shorts/B2Bi9Xr6d2A"
+  },
+  "train/jumping_jack/9mJPxiC4wuI": {
+    "source": "https://www.youtube.com/shorts/9mJPxiC4wuI"
+  },
+  "test/jumping_jack/636IhyuvN-4": {
+    "source": "https://youtube.com/shorts/636IhyuvN-4"
+  },
+  "test/jumping_jack/my_jumpingjack": {
+    "source": "filmed by me",
+    "frames": 184,
+    "detected": 184,
+    "fps": 30.24,
+    "rotation": "none"
+  },
+  "test/lunge/my_lunge": {
+    "source": "filmed by me",
+    "frames": 283,
+    "detected": 283,
+    "fps": 30.02,
+    "rotation": "none"
+  },
+  "test/side_step/my_sidestep": {
+    "source": "filmed by me",
+    "frames": 224,
+    "detected": 224,
+    "fps": 30.05,
+    "rotation": "none"
+  },
+  "test/squat/my_squart": {
+    "source": "filmed by me",
+    "frames": 325,
+    "detected": 325,
+    "fps": 30.08,
+    "rotation": "none"
+  },
+  "test/step_up/my_stepup": {
+    "source": "filmed by me",
+    "frames": 188,
+    "detected": 188,
+    "fps": 30.04,
+    "rotation": "none"
+  }
+}

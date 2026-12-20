@@ -1,0 +1,22 @@
+{
+  "side_step": {
+    "train": [ "https://www.youtube.com/shorts/kptNOiOTBgA", "https://www.youtube.com/shorts/GYmECwBE0U0", "https://www.youtube.com/shorts/zft6n0p0G3M", "https://www.youtube.com/shorts/E51yeXQYj74", "https://www.youtube.com/shorts/lQtnQPQYmv4" ],
+    "test": [ "https://www.youtube.com/shorts/df0036zWrDw" ]
+  },
+  "step_up": {
+    "train": [ "https://youtube.com/shorts/AiP9Cv0gkl8", "https://youtube.com/shorts/R8W8DA4jqvI", "https://www.youtube.com/shorts/1i39dKKPzsU", "https://www.youtube.com/shorts/wOoGczWEUoE", "https://www.youtube.com/shorts/85__swd8loc" ],
+    "test": [ "https://youtube.com/shorts/S9uzCELLo_0" ]
+  },
+  "lunge": {
+    "train": [ "https://youtube.com/shorts/b_2qgdXT_QQ", "https://youtube.com/shorts/wkPpcAqvats", "https://www.youtube.com/shorts/ezAWSmFSsxM", "https://www.youtube.com/shorts/tY4WpFQ_SmM", "https://www.youtube.com/shorts/znEIXTGPCV0" ],
+    "test": [ "https://www.youtube.com/shorts/i3TNJmnInI0" ]
+  },
+  "squat": {
+    "train": [ "https://www.youtube.com/shorts/4Ntle88WdKU", "https://www.youtube.com/shorts/3fl7uYmiMVw", "https://www.youtube.com/shorts/2j3oXXC577E", "https://www.youtube.com/shorts/Z09h_OcV0YU", "https://www.youtube.com/shorts/5Wd4S29E-yE" ],
+    "test": ["https://www.youtube.com/shorts/noW1ykycDf4" ]
+  },
+  "jumping_jack": {
+    "train": [ "https://youtube.com/shorts/yg3KQQn3QWg", "https://youtube.com/shorts/bT2iY8IjEU0", "https://www.youtube.com/shorts/S8V_iXijSwc", "https://www.youtube.com/shorts/B2Bi9Xr6d2A", "https://www.youtube.com/shorts/9mJPxiC4wuI" ],
+    "test": [ "https://youtube.com/shorts/636IhyuvN-4" ]
+  }
+}

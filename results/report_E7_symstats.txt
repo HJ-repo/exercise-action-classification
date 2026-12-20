@@ -1,0 +1,11 @@
+              precision    recall  f1-score   support
+
+jumping_jack       0.71      1.00      0.83        22
+       lunge       0.90      0.95      0.93        40
+   side_step       1.00      0.56      0.72        25
+       squat       0.98      0.95      0.97        44
+     step_up       0.91      0.92      0.91        52
+
+    accuracy                           0.90       183
+   macro avg       0.90      0.88      0.87       183
+weighted avg       0.91      0.90      0.89       183

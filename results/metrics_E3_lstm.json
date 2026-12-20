@@ -1,0 +1,82 @@
+{
+  "tag": "E3_lstm",
+  "model": "lstm",
+  "dataset": "angle_none",
+  "input_shape": [
+    30,
+    23
+  ],
+  "epochs": 30,
+  "standardize": false,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "per_seed": [
+    {
+      "seed": 0,
+      "train_acc": 0.97398841381073,
+      "val_acc": 0.7183098793029785,
+      "test_acc": 0.5960591133004927,
+      "test_macro_f1": 0.5749099870858866
+    },
+    {
+      "seed": 1,
+      "train_acc": 0.9566473960876465,
+      "val_acc": 0.7746478915214539,
+      "test_acc": 0.7339901477832512,
+      "test_macro_f1": 0.7564404019404019
+    },
+    {
+      "seed": 2,
+      "train_acc": 0.9349710941314697,
+      "val_acc": 0.7887324094772339,
+      "test_acc": 0.5221674876847291,
+      "test_macro_f1": 0.5771867283353547
+    }
+  ],
+  "saved_seed": 2,
+  "class_names": [
+    "jumping_jack",
+    "lunge",
+    "side_step",
+    "squat",
+    "step_up"
+  ],
+  "confusion_matrix": [
+    [
+      26,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      24,
+      6,
+      7,
+      7
+    ],
+    [
+      1,
+      12,
+      16,
+      0,
+      0
+    ],
+    [
+      0,
+      11,
+      1,
+      29,
+      7
+    ],
+    [
+      0,
+      42,
+      3,
+      0,
+      11
+    ]
+  ],
+  "most_confused": "step_up -> lunge (42)"
+}

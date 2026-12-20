@@ -1,0 +1,10 @@
+tag,model,features,occlusion,window,standardize,train_acc,val_acc,test_acc_mean,test_acc_std,test_macro_f1,most_confused
+E0_baseline,mlp,raw,none,30,False,0.998,0.784,0.704,0.015,0.717,lunge -> step_up (18)
+E1_angle,mlp,angle,none,30,False,0.98,0.709,0.663,0.036,0.676,step_up -> lunge (21)
+E2a_mirror,mlp,angle,mirror,30,False,0.994,0.761,0.691,0.051,0.7,step_up -> lunge (23)
+E2b_smooth,mlp,angle,smooth,30,False,0.994,0.737,0.626,0.028,0.638,step_up -> side_step (21)
+E3_lstm,lstm,angle,none,30,False,0.955,0.761,0.617,0.088,0.636,step_up -> lunge (42)
+E4_both,mlp,both,none,30,False,1.0,0.859,0.665,0.004,0.687,lunge -> step_up (21)
+E5_lstm_raw,lstm,raw,none,30,False,0.978,0.869,0.729,0.026,0.749,lunge -> step_up (15)
+E7_symstats,mlp,sym,none,60 (stats),True,1.0,1.0,0.907,0.012,0.888,side_step -> jumping_jack (7)
+E8_symstats_smooth,mlp,sym,smooth,60 (stats),True,1.0,0.967,0.878,0.035,0.865,step_up -> lunge (16)

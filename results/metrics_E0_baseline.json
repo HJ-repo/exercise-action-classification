@@ -1,0 +1,82 @@
+{
+  "tag": "E0_baseline",
+  "model": "mlp",
+  "dataset": "raw_none",
+  "input_shape": [
+    30,
+    99
+  ],
+  "epochs": 30,
+  "standardize": false,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "per_seed": [
+    {
+      "seed": 0,
+      "train_acc": 1.0,
+      "val_acc": 0.8169013857841492,
+      "test_acc": 0.7093596059113301,
+      "test_macro_f1": 0.7107746204018174
+    },
+    {
+      "seed": 1,
+      "train_acc": 1.0,
+      "val_acc": 0.7887324094772339,
+      "test_acc": 0.7192118226600985,
+      "test_macro_f1": 0.7452729433559204
+    },
+    {
+      "seed": 2,
+      "train_acc": 0.9942196607589722,
+      "val_acc": 0.7464788556098938,
+      "test_acc": 0.6847290640394089,
+      "test_macro_f1": 0.6944095290052736
+    }
+  ],
+  "saved_seed": 0,
+  "class_names": [
+    "jumping_jack",
+    "lunge",
+    "side_step",
+    "squat",
+    "step_up"
+  ],
+  "confusion_matrix": [
+    [
+      25,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      15,
+      9,
+      2,
+      18
+    ],
+    [
+      1,
+      12,
+      16,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      43,
+      4
+    ],
+    [
+      1,
+      10,
+      0,
+      0,
+      45
+    ]
+  ],
+  "most_confused": "lunge -> step_up (18)"
+}
