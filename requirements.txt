@@ -1,0 +1,12 @@
+# Python 3.10
+# Check each version with `pip list` in your own environment before submitting.
+mediapipe==0.10.21
+opencv-python==4.11.0.86
+pytubefix==10.2.1
+numpy<2
+pandas
+torch
+scikit-learn
+matplotlib
+# optional, only for `p1_2_post_processing.py --view` (3D skeleton viewer)
+# viser
